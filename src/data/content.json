@@ -1,0 +1,179 @@
+{
+  "homepage": {
+    "hero": {
+      "headline": "Plan Your Perfect Garden with Plant Planner",
+      "subheading": "The intelligent gardening companion that helps you plan, track, and optimize your garden for maximum yield and beauty.",
+      "ctaText": "Start Planning Today",
+      "ctaLink": "/features"
+    },
+    "features": {
+      "title": "Why Choose Plant Planner?",
+      "items": [
+        {
+          "title": "Smart Planning",
+          "description": "AI-powered recommendations based on your location, soil type, and growing conditions.",
+          "icon": "brain"
+        },
+        {
+          "title": "Seasonal Tracking",
+          "description": "Never miss the perfect planting time with our comprehensive seasonal calendar.",
+          "icon": "calendar"
+        },
+        {
+          "title": "Growth Monitoring",
+          "description": "Track your plants' progress with photos, notes, and growth metrics.",
+          "icon": "trending-up"
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Transform Your Gardening Experience",
+      "subtitle": "From beginner to expert, Plant Planner grows with you",
+      "items": [
+        "Reduce plant loss by 60% with optimal timing",
+        "Increase harvest yields with strategic planning",
+        "Save time with automated reminders and alerts",
+        "Learn best practices from our expert community"
+      ]
+    }
+  },
+  "features": {
+    "title": "Powerful Features for Every Gardener",
+    "subtitle": "Everything you need to create and maintain a thriving garden",
+    "features": [
+      {
+        "title": "Garden Layout Designer",
+        "description": "Create beautiful, functional garden layouts with our intuitive drag-and-drop designer. Optimize spacing, sunlight, and companion planting relationships.",
+        "image": "/images/layout-designer.jpg",
+        "benefits": [
+          "Visual garden planning",
+          "Companion planting suggestions",
+          "Space optimization",
+          "Sunlight mapping"
+        ]
+      },
+      {
+        "title": "Plant Database & Recommendations",
+        "description": "Access our comprehensive database of thousands of plants with personalized recommendations based on your specific growing conditions.",
+        "image": "/images/plant-database.jpg",
+        "benefits": [
+          "10,000+ plant varieties",
+          "Climate-specific recommendations",
+          "Care instructions",
+          "Growth predictions"
+        ]
+      },
+      {
+        "title": "Seasonal Planning Calendar",
+        "description": "Never miss important gardening tasks with our intelligent calendar that adapts to your local climate and growing seasons.",
+        "image": "/images/calendar.jpg",
+        "benefits": [
+          "Automated reminders",
+          "Local weather integration",
+          "Task prioritization",
+          "Multi-year planning"
+        ]
+      },
+      {
+        "title": "Progress Tracking & Analytics",
+        "description": "Monitor your garden's health and productivity with detailed analytics, photo journals, and growth tracking tools.",
+        "image": "/images/analytics.jpg",
+        "benefits": [
+          "Photo journals",
+          "Yield tracking",
+          "Health monitoring",
+          "Performance insights"
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Choose Your Growing Plan",
+    "subtitle": "Start free and upgrade as your garden grows",
+    "tiers": [
+      {
+        "name": "Seedling",
+        "price": "Free",
+        "period": "forever",
+        "description": "Perfect for small gardens and beginners",
+        "features": [
+          "Up to 3 garden plots",
+          "Basic plant database",
+          "Simple calendar reminders",
+          "Community support"
+        ],
+        "limitations": [
+          "Limited plant varieties",
+          "Basic features only"
+        ],
+        "ctaText": "Start Free",
+        "ctaLink": "/signup",
+        "popular": false
+      },
+      {
+        "name": "Gardener",
+        "price": "$9.99",
+        "period": "per month",
+        "description": "For serious gardeners ready to optimize their harvest",
+        "features": [
+          "Unlimited garden plots",
+          "Full plant database (10,000+ varieties)",
+          "Advanced planning tools",
+          "Weather integration",
+          "Photo journals",
+          "Growth analytics",
+          "Priority email support"
+        ],
+        "limitations": [],
+        "ctaText": "Start 14-Day Free Trial",
+        "ctaLink": "/signup?plan=gardener",
+        "popular": true
+      },
+      {
+        "name": "Master Gardener",
+        "price": "$19.99",
+        "period": "per month",
+        "description": "For professionals and advanced gardeners",
+        "features": [
+          "Everything in Gardener",
+          "AI-powered recommendations",
+          "Advanced analytics & insights",
+          "Custom plant varieties",
+          "Team collaboration tools",
+          "API access",
+          "Phone support"
+        ],
+        "limitations": [],
+        "ctaText": "Start 14-Day Free Trial",
+        "ctaLink": "/signup?plan=master",
+        "popular": false
+      }
+    ]
+  },
+  "about": {
+    "title": "Growing Better Gardens Together",
+    "mission": "At Plant Planner, we believe everyone deserves the joy and satisfaction of a thriving garden. Our mission is to make gardening accessible, successful, and enjoyable for gardeners of all experience levels.",
+    "story": "Founded by passionate gardeners and technology enthusiasts, Plant Planner was born from the frustration of failed harvests and wasted time. We combined decades of gardening expertise with modern technology to create a tool that truly helps gardens flourish.",
+    "values": [
+      {
+        "title": "Sustainability",
+        "description": "We promote sustainable gardening practices that benefit both gardeners and the environment."
+      },
+      {
+        "title": "Community",
+        "description": "Gardening is better together. We foster a supportive community of growers sharing knowledge and experiences."
+      },
+      {
+        "title": "Innovation",
+        "description": "We continuously innovate to bring you the most effective and user-friendly gardening tools."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions? We'd love to hear from you.",
+    "email": "hello@plantplanner.com",
+    "phone": "+1 (555) 123-4567",
+    "address": "123 Garden Lane, Green Valley, CA 95033"
+  }
+}
